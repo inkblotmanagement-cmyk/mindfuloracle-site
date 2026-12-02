@@ -257,3 +257,11 @@ p { margin: 0 0 1em; }
   padding: 1.1rem 1.25rem;
   font-weight: 600;
 }
+
+.webinar-subtitle {
+  margin: 0.2rem 0 0;
+  color: var(--gold-300);
+  font-weight: 600;
+  font-size: 0.98rem;
+  line-height: 1.35;
+}
