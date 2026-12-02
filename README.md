@@ -8,7 +8,8 @@ It is a plain static site (HTML, CSS, and a few lines of JavaScript for the mobi
 
 | File | What it is |
 | --- | --- |
-| `index.html` | The whole site: home, What we offer, Free community tools, About, Contact |
+| `index.html` | The home page: What we offer, Free community tools, About, Contact |
+| `academy.html` | Mindful Oracle Leadership Academy: webinars, core course, AI track, Companion, certificates |
 | `styles.css` | Colors and layout (dark navy and teal with gold accents, mobile-first) |
 | `main.js` | Opens and closes the menu on phones |
 | `404.html` | "Page not found" page |
