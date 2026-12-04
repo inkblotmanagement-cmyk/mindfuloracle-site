@@ -265,3 +265,38 @@ p { margin: 0 0 1em; }
   font-size: 0.98rem;
   line-height: 1.35;
 }
+
+/* Academy tools: guided chat and JMGL teaching demo */
+.js-only { display: none; }
+.js .js-only { display: block; }
+.js .no-js-note { display: none; }
+.tool-panel { background: var(--navy-800); border: 1px solid var(--line); border-radius: var(--radius); padding: 1.25rem; margin-top: 1.5rem; box-shadow: var(--shadow); }
+.tool-panel h3 { color: var(--teal-300); }
+.tool-label { border-left: 4px solid var(--gold-400); padding: 0.4rem 0.8rem; background: var(--navy-900); color: var(--gold-300); }
+.chat-log { max-height: 20rem; overflow-y: auto; background: var(--navy-900); border: 1px solid var(--line); border-radius: 10px; padding: 0.75rem 1rem; margin-bottom: 0.9rem; }
+.chat-msg { margin: 0 0 0.75rem; }
+.chat-who { font-weight: 700; color: var(--teal-300); }
+.chat-you .chat-who { color: var(--gold-300); }
+.chat-chips { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1rem; }
+.chip { font: inherit; font-size: 0.95rem; min-height: 44px; padding: 0.4rem 0.9rem; border-radius: 999px; border: 1px solid var(--teal-400); background: transparent; color: var(--teal-300); cursor: pointer; }
+.chip:hover { background: var(--navy-700); color: var(--gold-300); }
+.tool-form label { display: block; font-weight: 600; margin-bottom: 0.35rem; }
+.tool-row { display: flex; flex-wrap: wrap; gap: 0.6rem; }
+.tool-row input { flex: 1 1 14rem; min-height: 48px; padding: 0.5rem 0.9rem; font: inherit; color: var(--text); background: var(--navy-950); border: 1px solid var(--teal-400); border-radius: 10px; }
+.tool-row .btn { border: 0; cursor: pointer; font: inherit; font-weight: 700; }
+.demo-result { margin-top: 1rem; }
+.demo-verdict { background: var(--navy-900); border: 1px solid var(--line); border-left: 6px solid var(--teal-400); border-radius: 10px; padding: 0.9rem 1.1rem; }
+.demo-verdict p { margin: 0 0 0.5rem; }
+.demo-verdict p:last-child { margin-bottom: 0; }
+.demo-badge { display: inline-block; padding: 0.1rem 0.7rem; border-radius: 999px; font-weight: 800; color: var(--navy-950); background: var(--teal-400); }
+.demo-modify { border-left-color: var(--gold-400); }
+.demo-modify .demo-badge { background: var(--gold-400); }
+.demo-block { border-left-color: #ff9b8a; }
+.demo-block .demo-badge { background: #ff9b8a; }
+.demo-escalate { border-left-color: var(--gold-300); }
+.demo-escalate .demo-badge { background: var(--gold-300); }
+.demo-decision { font-weight: 700; font-size: 1.1rem; }
+.demo-request, .demo-law { color: var(--muted); }
+.demo-reset { margin-top: 0.5rem; cursor: pointer; background: transparent; font: inherit; font-weight: 700; }
+.demo-reset[hidden] { display: none; }
+.chat-log { color-scheme: dark; }
