@@ -1,4 +1,5 @@
-// Click-through webinar slideshow on the Leadership Academy page.
+// Click-through webinar slideshow on the Leadership Academy page (13 slides).
+// The counter, dots, and slide count come from the markup, so adding slides only needs academy.html.
 (function () {
   var root = document.getElementById("webinar-slideshow");
   if (!root) return;
