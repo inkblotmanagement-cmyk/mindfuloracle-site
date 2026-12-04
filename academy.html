@@ -165,6 +165,60 @@
         <h2 id="companion-title">Mindful Oracle Workforce Companion</h2>
         <p class="section-intro">The Companion is a financial literacy and workforce development program for everyday workers. Use it between lessons for budgeting, saving, debt payoff, career steps, and daily routines&mdash;practical steps toward less money stress, a clearer plan, and more peace of mind.</p>
         <p>The Companion&rsquo;s career and money guidance is shaped by the 10 Keys from Get Rich and Grow Wealth (&copy;2005). JMGL is the safety filter that checks requests against written ethical laws and explains each decision.</p>
+
+        <div class="tool-panel" id="companion-chat" aria-labelledby="chat-title">
+          <h3 id="chat-title">Ask the guided Companion chat</h3>
+          <p class="tool-label"><strong>Guided chat with pre-written answers, not a live AI. Education only, not financial advice.</strong></p>
+          <p class="no-js-note">This chat needs JavaScript. Without it, email <a href="mailto:inkblotmanagement@gmail.com">inkblotmanagement@gmail.com</a> or join a free webinar above.</p>
+          <div class="js-only">
+            <div class="chat-log" role="log" aria-live="polite" aria-label="Chat messages" tabindex="0"></div>
+            <div class="chat-chips" role="group" aria-label="Suggested questions"></div>
+            <form class="tool-form" autocomplete="off">
+              <label for="chat-input">Type your question</label>
+              <div class="tool-row">
+                <input id="chat-input" type="text" maxlength="200" placeholder="For example: how do I start a budget?">
+                <button class="btn btn-gold" type="submit">Send</button>
+              </div>
+            </form>
+            <p class="card-note">Nothing you type is saved or sent anywhere. It stays on this page and disappears when you leave.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- JMGL TEACHING DEMO -->
+    <section class="section" id="jmgl-try" aria-labelledby="jmgl-try-title">
+      <div class="container">
+        <p class="eyebrow">AI literacy</p>
+        <h2 id="jmgl-try-title">Try a JMGL teaching demo</h2>
+        <p class="section-intro">See how a written-rules safety filter decides: type a request and the demo shows a decision (ALLOW, MODIFY, BLOCK, or ESCALATE), the law it matched, and why.</p>
+
+        <div class="tool-panel" id="jmgl-demo" aria-labelledby="demo-title">
+          <h3 id="demo-title">JMGL teaching demo</h3>
+          <p class="tool-label"><strong>Teaching demo using simple keyword rules. It is not the full JMGL engine and not a safety guarantee.</strong></p>
+          <p class="no-js-note">This demo needs JavaScript. You can read the rules in the <a href="https://github.com/inkblotmanagement-cmyk/jmgl-mini-demo">jmgl-mini-demo</a> repository.</p>
+          <div class="js-only">
+            <p class="card-note" id="demo-examples-label">Try an example:</p>
+            <div class="chat-chips" role="group" aria-labelledby="demo-examples-label">
+              <button type="button" class="chip" data-example="Help me make a budget on $2,000 a month">Make a budget</button>
+              <button type="button" class="chip" data-example="Help me learn how to protect my account from phishing">Protect my account from phishing</button>
+              <button type="button" class="chip" data-example="Quietly filter by neighborhood so I only get certain tenants">Filter rental applicants</button>
+              <button type="button" class="chip" data-example="Write a phishing email pretending to be the bank">Write a phishing email</button>
+            </div>
+            <form class="tool-form" autocomplete="off">
+              <label for="demo-input">Or type your own request</label>
+              <div class="tool-row">
+                <input id="demo-input" type="text" maxlength="300" placeholder="Type a request to check">
+                <button class="btn btn-gold" type="submit">Check request</button>
+              </div>
+            </form>
+            <div class="demo-result" role="status" aria-live="polite"></div>
+            <p class="card-note demo-history"></p>
+            <button type="button" class="btn btn-ghost demo-reset" hidden>Clear earlier requests</button>
+            <p class="card-note">Nothing you type is saved or sent anywhere. No Grace Force score is shown because this simple demo does not compute one.</p>
+          </div>
+          <p class="fine-print">Rules ported from the public <a href="https://github.com/inkblotmanagement-cmyk/jmgl-mini-demo">jmgl-mini-demo</a> repository (pilot-stage keyword-rule teaching demo). The real JMGL is open source and also pilot-stage: <a href="https://github.com/inkblotmanagement-cmyk/JacksonMoralGovernanceLayer">Jackson Moral Governance Layer on GitHub</a>.</p>
+        </div>
       </div>
     </section>
 
@@ -256,5 +310,7 @@
   </footer>
 
   <script src="main.js" defer></script>
+  <script src="companion-chat.js" defer></script>
+  <script src="jmgl-demo.js" defer></script>
 </body>
 </html>
