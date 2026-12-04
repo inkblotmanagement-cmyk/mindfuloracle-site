@@ -132,6 +132,23 @@ p { margin: 0 0 1em; }
 .section-alt { background: var(--navy-900); border-block: 1px solid var(--line); }
 .section-intro { color: var(--muted); max-width: 44rem; font-size: 1.1rem; margin-bottom: 2rem; }
 
+/* Textbook download */
+.textbook-grid { display: grid; gap: 2rem; align-items: start; }
+.textbook-cover { margin: 0; max-width: 16rem; }
+.textbook-cover img {
+  width: 100%; height: auto;
+  border-radius: var(--radius);
+  border: 1px solid var(--line);
+  box-shadow: var(--shadow);
+}
+.textbook-subtitle { color: var(--teal-300); font-size: 1.15rem; font-weight: 600; margin: -0.35rem 0 0.85rem; }
+.textbook-grid .feature-lede { margin-bottom: 0.85rem; }
+.textbook-grid .hero-actions { margin-top: 1.15rem; }
+.textbook-grid .fine-print { margin-top: 1rem; }
+@media (min-width: 760px) {
+  .textbook-grid { grid-template-columns: 16rem 1fr; gap: 2.5rem; align-items: center; }
+}
+
 .cards { display: grid; gap: 1.25rem; }
 @media (min-width: 760px) { .cards-2 { grid-template-columns: repeat(2, 1fr); } }
 @media (min-width: 960px) { .cards { grid-template-columns: repeat(3, 1fr); } .cards-2 { grid-template-columns: repeat(2, 1fr); } }
