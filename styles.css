@@ -432,3 +432,24 @@ p { margin: 0 0 1em; }
   .slideshow-prev,
   .slideshow-next { min-width: 0; flex: 1 1 auto; }
 }
+
+/* Narrated slideshow videos */
+.slide-video {
+  margin-top: 2rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--line);
+}
+.slide-video h3 { color: var(--teal-300); }
+.slide-video > p { color: var(--muted); max-width: 44rem; }
+.slide-video video {
+  display: block;
+  width: 100%;
+  max-width: 960px;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  background: var(--navy-950);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+.slide-video .hero-actions { margin-top: 1rem; }
